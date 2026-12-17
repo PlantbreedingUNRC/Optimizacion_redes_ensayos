@@ -38,4 +38,4 @@ Define el número de sitios de evaluación requeridos dentro de cada subregión.
 * **Título:** Desarrollo e implementación de protocolos para el análisis del rendimiento y calidad en redes de evaluación de cultivares de trigo.
 * **Capítulo Relacionado:** Capítulo 4: Optimización del número de repeticiones, años y sitios para la evaluación en un megaambiente.
 * **Grado:** Tesis para optar al título de Doctora en Ciencias Agropecuarias.
-* **Estado:** En preparación / Finalización de manuscrito (2026).
+* **Estado:** Tesis defendida y aprobada el 09 de diciembre del 2026.
